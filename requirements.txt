@@ -18,3 +18,5 @@ ultralytics
 # --- Tests (all PRs) ---
 pytest
 httpx
+anyio[asyncio]
+pytest-anyio
