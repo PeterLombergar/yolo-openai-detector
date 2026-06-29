@@ -1,0 +1,19 @@
+[project]
+name = "cpu-yolo-openai"
+version = "0.0.1"
+description = "Stateless CPU-only YOLO object detector behind an OpenAI-compatible Chat Completions surface."
+requires-python = ">=3.10"
+readme = "README.md"
+
+# Dependencies are tracked in requirements.txt during early development.
+# Each PR adds only the dependencies it actually uses (see AGENTS.md sec.7).
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

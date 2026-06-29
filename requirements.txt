@@ -1,0 +1,20 @@
+# Declared stack from strategic discovery. Each PR adds only what it needs;
+# do not install everything up front. See AGENTS.md and docs/architecture.md.
+
+# --- API layer (PR-1) ---
+fastapi
+uvicorn[standard]
+
+# --- Validation (PR-3) ---
+pydantic>=2
+
+# --- Image decode (PR-4) ---
+pillow
+numpy
+
+# --- Inference, v1 backend (PR-5). AGPL-3.0 — see README license note. ---
+ultralytics
+
+# --- Tests (all PRs) ---
+pytest
+httpx
