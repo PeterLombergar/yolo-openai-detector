@@ -6,15 +6,17 @@ fastapi
 uvicorn[standard]
 
 # --- Validation (PR-3) ---
-pydantic>=2
+# pydantic>=2
 
 # --- Image decode (PR-4) ---
-pillow
-numpy
+# pillow
+# numpy
 
 # --- Inference, v1 backend (PR-5). AGPL-3.0 — see README license note. ---
-ultralytics
+# ultralytics
 
 # --- Tests (all PRs) ---
 pytest
 httpx
+anyio[asyncio]
+pytest-anyio
